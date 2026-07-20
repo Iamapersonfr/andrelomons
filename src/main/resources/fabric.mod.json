@@ -1,0 +1,37 @@
+{
+	"schemaVersion": 1,
+	"id": "andrelomons",
+	"version": "${version}",
+	"name": "AndreloMons",
+	"description": "Addon mod for the Kawaii Court Cobblemon server.",
+	"authors": [
+		"iamaperson2239!"
+	],
+	"contact": {
+		"homepage": "",
+		"sources": ""
+	},
+	"license": "MIT",
+	"icon": "assets/KAWAII COURT.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.andrelomons.AndreloMons"
+		],
+		"fabric-datagen": [
+			"net.andrelomons.AndreloMonsDataGenerator"
+		],
+		"client": [
+			"net.andrelomons.AndreloMonsClient"
+		]
+	},
+	"mixins": [
+		"andrelomons.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}
